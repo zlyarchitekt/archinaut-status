@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.76%",
-    "time": 1052,
-    "timeDay": 1045,
-    "timeWeek": 1037,
-    "timeMonth": 1050,
-    "timeYear": 1052,
+    "time": 1050,
+    "timeDay": 869,
+    "timeWeek": 997,
+    "timeMonth": 1044,
+    "timeYear": 1050,
     "dailyMinutesDown": {
       "2026-10-23": 296
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
-    "time": 1958,
-    "timeDay": 2378,
-    "timeWeek": 2984,
-    "timeMonth": 2531,
-    "timeYear": 1958,
+    "time": 1961,
+    "timeDay": 2217,
+    "timeWeek": 2830,
+    "timeMonth": 2521,
+    "timeYear": 1961,
     "dailyMinutesDown": {
       "2026-10-13": 448
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 365,
-    "timeDay": 307,
-    "timeWeek": 396,
-    "timeMonth": 349,
-    "timeYear": 365,
+    "time": 364,
+    "timeDay": 255,
+    "timeWeek": 397,
+    "timeMonth": 346,
+    "timeYear": 364,
     "dailyMinutesDown": {}
   },
   {
@@ -63,16 +63,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/archinaut.pl.ico",
     "slug": "wersja-wtyczki",
     "status": "up",
-    "uptime": "99.73%",
+    "uptime": "99.74%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.73%",
-    "time": 563,
-    "timeDay": 1059,
-    "timeWeek": 610,
-    "timeMonth": 530,
-    "timeYear": 563,
+    "uptimeYear": "99.74%",
+    "time": 561,
+    "timeDay": 440,
+    "timeWeek": 600,
+    "timeMonth": 527,
+    "timeYear": 561,
     "dailyMinutesDown": {
       "2026-10-23": 296
     }
